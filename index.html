@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca CEP Fofinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bear-bg"></div>
+
+    <div class="container">
+        <h1>🐾 Busca CEP 🐾</h1>
+        <p>Digite o CEP para encontrar o endereço:</p>
+        
+        <div class="search-box">
+            <input type="text" id="cep" placeholder="00000-000" maxlength="9">
+            <button onclick="buscarEndereco()">Buscar</button>
+        </div>
+
+        <div id="resultado" class="resultado">
+            <p><strong>Logradouro:</strong> <span id="rua">...</span></p>
+            <p><strong>Bairro:</strong> <span id="bairro">...</span></p>
+            <p><strong>Cidade:</strong> <span id="cidade">...</span></p>
+            <p><strong>Estado:</strong> <span id="uf">...</span></p>
+            <p><strong>CEP:</strong> <span id="cep-info">...</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
